@@ -159,7 +159,7 @@ $$
 ### Respuesta=
 
 $$
-\text{Sin solución (sistema incompatible): aparece el renglón } 0 = 1
+\text{Sin solución: aparece el renglón } 0 = 1
 $$
 
 ---
@@ -195,7 +195,7 @@ $$
 ### Respuesta=
 
 $$
-\text{Sin solución (sistema incompatible): aparece el renglón } 0 = 1
+\text{Sin solución: aparece el renglón } 0 = 1
 $$
 
 ---
